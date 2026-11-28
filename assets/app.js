@@ -68,30 +68,35 @@
 
   // ----- la tournée -----
   function tournee() {
+    const barre = $("route-barre");
+    barre.textContent = "";
+    DATA.cartes.forEach((c, i) => {
+      const s = el("i");
+      s.id = "arret-" + i;
+      s.style.setProperty("--d", c.duree);
+      s.style.setProperty("--c", COULEURS[c.orateur]);
+      barre.appendChild(s);
+    });
     const route = $("route");
     route.textContent = "";
-    DATA.cartes.forEach((c, i) => {
-      const b = el("button", "stop");
-      b.type = "button";
-      b.id = "arret-" + i;
-      b.style.setProperty("--d", c.duree);
-      b.style.setProperty("--c", COULEURS[c.orateur]);
-      b.title = c.titre;
-      b.appendChild(el("b", "", String(i + 1)));
-      b.appendChild(el("span", "", mmss(debuts[i]) + " · " + c.duree + " s"));
-      b.appendChild(el("em", "", c.titre.replace(/^Étape \d · /, "")));
-      b.addEventListener("click", () => document.getElementById("carte-" + i).scrollIntoView({ block: "start" }));
-      route.appendChild(b);
-    });
-    const leg = $("route-legende");
-    leg.textContent = "";
-    noms.forEach((n, o) => {
-      const s = el("span");
-      s.style.setProperty("--c", COULEURS[o]);
-      s.appendChild(el("i"));
-      s.appendChild(el("b", "", n));
-      s.appendChild(document.createTextNode(" " + mmss(tempsDe(o)) + " · " + DATA.cartes.filter((c) => c.orateur === o).length + " cartes"));
-      leg.appendChild(s);
+    noms.forEach((nom, o) => {
+      const col = el("div", "leg");
+      col.style.setProperty("--c", COULEURS[o]);
+      const head = el("div", "leg-head");
+      head.appendChild(el("strong", "", nom));
+      head.appendChild(el("span", "", mmss(tempsDe(o)) + " · " + DATA.roles[o]));
+      col.appendChild(head);
+      DATA.cartes.forEach((c, i) => {
+        if (c.orateur !== o) return;
+        const b = el("button", "leg-card");
+        b.type = "button";
+        b.appendChild(el("b", "", String(i + 1)));
+        b.appendChild(el("em", "", c.titre.replace(/^Étape \d · /, "")));
+        b.appendChild(el("span", "", mmss(debuts[i]) + " · " + c.duree + " s"));
+        b.addEventListener("click", () => document.getElementById("carte-" + i).scrollIntoView({ block: "start" }));
+        col.appendChild(b);
+      });
+      route.appendChild(col);
     });
   }
 
@@ -107,6 +112,8 @@
       const a = el("a", "thumb");
       a.href = "presentation/index.html#" + (i + 1);
       a.title = "Ouvrir le support à cette carte";
+      a.target = "_blank";
+      a.rel = "noopener";
       const img = document.createElement("img");
       img.src = "assets/vignettes/c" + String(i + 1).padStart(2, "0") + ".png";
       img.alt = "Aperçu de la carte " + (i + 1);
@@ -210,6 +217,7 @@
   function afficher() {
     const t = ecoule();
     $("chrono-temps").textContent = mmss(t);
+    $("chrono-mini").textContent = mmss(t);
     if (!chrono.actif && chrono.cumul === 0) return;
     const c = DATA.cartes[chrono.carte];
     const fin = debuts[chrono.carte] + c.duree;
@@ -263,6 +271,7 @@
     $("chrono-go").textContent = "Démarrer";
     $("chrono-suivante").disabled = true;
     $("chrono-temps").textContent = "00:00";
+    $("chrono-mini").textContent = "00:00";
     $("chrono-carte").textContent = typo("Lancer le chronomètre, puis passer les cartes avec la barre d’espace.");
     $("chrono-ecart").textContent = "";
     marquer();
@@ -273,6 +282,14 @@
     e.preventDefault();
     suivante();
   });
+
+  function volet(ouvert) {
+    $("chrono").hidden = !ouvert;
+    $("chrono-ouvrir").hidden = ouvert;
+    $("chrono-ouvrir").setAttribute("aria-expanded", String(ouvert));
+  }
+  $("chrono-ouvrir").addEventListener("click", () => volet(true));
+  $("chrono-fermer").addEventListener("click", () => volet(false));
 
   $("mode-reperes").addEventListener("change", (e) => document.body.classList.toggle("reperes", e.target.checked));
 

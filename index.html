@@ -19,9 +19,9 @@
     <h1 id="titre"></h1>
     <p class="sub" id="sous-titre"></p>
     <nav class="actions">
-      <a class="btn primary" href="presentation/index.html">Ouvrir le support</a>
-      <a class="btn" href="presentation_conexance.pdf">Support en PDF</a>
-      <a class="btn" href="rapport.pdf">Rapport complet</a>
+      <a class="btn primary" href="presentation/index.html" target="_blank" rel="noopener">Ouvrir le support</a>
+      <a class="btn" href="presentation_conexance.pdf" target="_blank" rel="noopener">Support en PDF</a>
+      <a class="btn" href="rapport.pdf" target="_blank" rel="noopener">Rapport complet</a>
     </nav>
   </div>
   <aside class="envelope-side">
@@ -36,10 +36,10 @@
   <section class="block" id="tournee">
     <div class="block-head">
       <h2><span class="no">1</span> La tournée</h2>
-      <p>Quatorze cartes, trois voix. La largeur de chaque arrêt est proportionnelle à son temps de parole.</p>
+      <p>Quatorze cartes, trois voix, dix minutes. Cliquer sur une carte mène à son texte.</p>
     </div>
-    <div class="route" id="route"></div>
-    <div class="route-legend" id="route-legende"></div>
+    <div class="split" id="route-barre" aria-hidden="true"></div>
+    <div class="legs" id="route"></div>
   </section>
 
   <section class="block" id="script">
@@ -68,7 +68,9 @@
   </section>
 </main>
 
-<div class="chrono" id="chrono">
+<button class="chrono-pill" id="chrono-ouvrir" type="button" aria-expanded="false"><span>Répétition</span><b id="chrono-mini">00:00</b></button>
+
+<div class="chrono" id="chrono" hidden>
   <div class="chrono-time"><b id="chrono-temps">00:00</b><span id="chrono-cible">cible 10:00</span></div>
   <div class="chrono-now"><span class="label">Répétition</span><p id="chrono-carte">Lancer le chronomètre, puis passer les cartes avec la barre d’espace.</p></div>
   <div class="chrono-delta" id="chrono-ecart"></div>
@@ -76,6 +78,7 @@
     <button class="btn small primary" id="chrono-go" type="button">Démarrer</button>
     <button class="btn small" id="chrono-suivante" type="button" disabled>Carte suivante</button>
     <button class="btn small" id="chrono-zero" type="button">Remettre à zéro</button>
+    <button class="btn small" id="chrono-fermer" type="button">Réduire</button>
   </div>
 </div>
 
