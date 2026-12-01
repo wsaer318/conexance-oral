@@ -1,7 +1,7 @@
 // Contenu de l'oral, version diaporama du groupe : script et questions alignés sur « Analyse stratégique Conexance » (14 diapositives).
 // « orateur » vaut 0, 1 ou 2 : la position dans la liste « membres ».
 window.ORAL = {
-  titre: "Comment transformer un avantage fondé sur les données d’achat et le courrier en une position durable ?",
+  titre: "Comment faire durer l’avantage des données d’achat au-delà du courrier ?",
   sousTitre: "Conexance by Choreograph · analyse stratégique · version diaporama du groupe",
   dureeCible: 600,
   cle: "conexance-groupe",
@@ -19,7 +19,7 @@ window.ORAL = {
       ecran: "Diapositive de titre : la question posée et les trois noms.",
       script: [
         "Bonjour. Nous avons étudié Conexance by Choreograph, une entreprise lilloise du groupe WPP. Je précise que j’y travaille : notre analyse repose pourtant sur des sources publiques, que chacun peut vérifier.",
-        "Notre question : comment transformer un avantage fondé sur les données d’achat et le courrier en une position durable ?"
+        "Notre question : comment faire durer l’avantage des données d’achat au-delà du courrier ?"
       ],
       reperes: ["Dire d’emblée que l’analyse repose sur des sources publiques", "Regarder la salle, pas l’écran"]
     },
