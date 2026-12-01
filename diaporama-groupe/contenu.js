@@ -115,7 +115,7 @@ window.ORAL = {
       ecran: "Matrice d’Ansoff : quatre voies notées sur 25 (21, 20, 18, 13).",
       script: [
         "Dernière étape : les voies de développement, classées avec la matrice d’Ansoff et notées sur cinq critères : attrait du marché, cohérence avec l’avantage, faisabilité, risque et rapidité.",
-        "Deux priorités. La pénétration du marché, 21 sur 25 : recruter des adhérents dans les secteurs actuels grâce à la preuve de performance. Le développement de produits, 20 sur 25 : digitaliser l’offre, avec des ciblages activables en e-mail, sur les réseaux sociaux et en display grâce à WPP Media, et MyModel enrichi par l’IA.",
+        "Deux priorités. La pénétration du marché, 21 sur 25 : recruter des adhérents dans les secteurs actuels grâce à la preuve de performance. Le développement de produits, 20 sur 25 : digitaliser l’offre, avec des ciblages activables en e-mail, sur les réseaux sociaux et en bannières grâce à WPP Media, et MyModel enrichi par l’IA.",
         "Ensuite, le développement de marchés, 18 sur 25 : de nouvelles bases sectorielles, dans l’assurance, l’énergie ou la restauration, et d’autres pays européens. Enfin la diversification, 13 sur 25 : un commerce media mutualisé, que nous gardons au stade de pilote. Linda va maintenant présenter nos recommandations."
       ],
       reperes: ["Un point d’écart entre 21 et 20 : les deux priorités avancent ensemble", "Pour l’e-mail, seulement avec un consentement qui couvre cet usage"]
@@ -127,7 +127,7 @@ window.ORAL = {
         "Notre analyse répond d’abord aux points faibles, dans un ordre précis : rentabiliser et prouver d’abord, pour financer la diversification ensuite.",
         "Première réponse : rentabiliser le courrier. Une offre destinée aux annonceurs qui ne peuvent plus démarcher par téléphone, testée dès 2027 avec un groupe témoin pour prouver l’effet réel. Il faut aussi comprendre la hausse des charges externes, qui explique l’essentiel de la perte de 2025.",
         "Deuxième réponse : rendre la différence visible, avec une marque enfin stabilisée et un baromètre annuel de la performance du courrier ciblé.",
-        "Troisième réponse : réaliser au moins 1,5 million d’euros hors courrier en 2029. Un montant en euros, et non un pourcentage, parce qu’un pourcentage pourrait monter simplement parce que le courrier s’effondre."
+        "Troisième réponse : réaliser au moins 1,5 million d’euros hors courrier en 2029, avec des offres nouvelles, lancées après 2026. Un montant en euros, et non un pourcentage, parce qu’un pourcentage pourrait monter simplement parce que le courrier s’effondre."
       ],
       reperes: ["Les repères sont à recalibrer avec les données internes", "Charges externes : +358 k€ en 2025, nature non détaillée dans l’annexe"]
     },
@@ -181,7 +181,7 @@ window.ORAL = {
       r: "La matrice classe un domaine selon la croissance de son marché et sa part relative, pas selon sa rentabilité réelle. Le courrier est bien en position forte sur un marché qui recule, mais les comptes 2025 montrent une perte de 499 000 euros. C’est pourquoi le retour à l’équilibre dès 2027 passe avant les investissements.",
       piege: "Ne pas défendre la matrice au-delà de ce qu’elle mesure." },
     { orateur: 1, q: "Comment avez-vous obtenu 21, 20, 18 et 13 sur 25 ?",
-      r: "Chaque voie est notée de 1 à 5 sur cinq critères : attrait du marché, cohérence avec l’avantage, faisabilité, maîtrise du risque et rapidité. Le détail figure en annexe du rapport. La pénétration a la note maximale en cohérence, faisabilité et rapidité, mais seulement 2 en attrait, parce que ses secteurs reculent. Le développement de produits a le profil inverse : 5 en attrait, une mise en œuvre moins directe. La diversification est la plus risquée et la plus lente : 2 en risque, 1 en rapidité.",
+      r: "Chaque voie est notée de 1 à 5 sur cinq critères : attrait du marché, cohérence avec l’avantage, faisabilité, maîtrise du risque et rapidité. Le détail figure dans la figure 11 du rapport. La pénétration a la note maximale en cohérence, faisabilité et rapidité, mais seulement 2 en attrait, parce que ses secteurs reculent. Le développement de produits a le profil inverse : 5 en attrait, une mise en œuvre moins directe. La diversification est la plus risquée et la plus lente : 2 en risque, 1 en rapidité.",
       piege: "Un point d’écart entre 21 et 20 ne départage pas vraiment : les deux priorités avancent ensemble." },
     { orateur: 1, q: "Digitaliser l’offre avec l’e-mail, n’est-ce pas contradictoire avec le droit de la prospection ?",
       r: "C’est la condition à respecter. L’e-mail de prospection exige un consentement, qui ne se transmet pas librement à des partenaires. Nous visons donc deux choses : activer les ciblages sur les plateformes publicitaires grâce aux outils de WPP Media, avec l’accord des adhérents, et n’utiliser l’e-mail que pour des adresses dont le consentement couvre cet usage.",
@@ -193,7 +193,7 @@ window.ORAL = {
       r: "C’est un repère, pas une prévision. Les ventes se sont stabilisées en 2025 ; la perte vient surtout d’une hausse de 358 000 euros des charges externes, qu’il faut comprendre poste par poste. Avec l’offre destinée aux annonceurs qui ne peuvent plus démarcher par téléphone, le retour à l’équilibre d’exploitation est l’objectif le plus atteignable.",
       piege: "Ne pas promettre : les données internes peuvent conduire à recalibrer." },
     { orateur: 2, q: "Pourquoi fixer 1,5 M€ hors courrier, plutôt qu’un pourcentage ?",
-      r: "Parce qu’un pourcentage peut s’améliorer sans que rien n’ait été construit : si le courrier s’effondre, la part du reste augmente mécaniquement. Un montant en euros oblige à créer réellement de nouveaux revenus.",
+      r: "Parce qu’un pourcentage peut s’améliorer sans que rien n’ait été construit : si le courrier s’effondre, la part du reste augmente mécaniquement. Un montant en euros oblige à créer réellement de nouveaux revenus. Et nous ne comptons que les offres lancées après 2026 : l’enrichissement ou la réactivation, qui existent déjà, n’entrent pas dans ce montant.",
       piege: "Réponse courte : c’est un argument de méthode, pas un chiffre interne." },
     { orateur: 2, q: "Qu’est-ce qu’un test avec groupe témoin, concrètement ?",
       r: "On prend un même ensemble de foyers éligibles et on les répartit au hasard en trois groupes à budget égal : ciblage Conexance, ciblage habituel de l’enseigne, aucun envoi. On compare ensuite les clients et la marge supplémentaires sur la même période, après les coûts de données, d’impression et d’affranchissement. Le matchback actuel compte aussi les clients qui auraient acheté sans courrier ; le groupe témoin les écarte.",

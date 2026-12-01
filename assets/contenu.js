@@ -189,7 +189,7 @@ window.ORAL = {
       r: "Parce que trois facteurs y diffèrent en même temps : le droit applicable, le concurrent de référence, qui est la coopérative Abacus d’Epsilon, et la base elle-même, distincte des programmes français. Les ressources communes sont la plateforme et les méthodes.",
       piege: "Nous ne connaissons pas la rentabilité de ce domaine." },
     { orateur: 1, q: "Vos notes sur les cinq forces ne sont-elles pas subjectives ?",
-      r: "Ce sont nos notes, et nous le disons. Chacune est justifiée par un fait daté dans le tableau 7 et en annexe A. La grille de 0 à 9 sert à comparer deux marchés et à hiérarchiser les pressions, pas à mesurer.",
+      r: "Ce sont nos notes, et nous le disons. Chacune est justifiée par un fait daté dans le tableau 7 et, pour le marché digital, en annexe. La grille de 0 à 9 sert à comparer deux marchés et à hiérarchiser les pressions, pas à mesurer.",
       piege: "Donner un exemple : substituts notés 8 parce que la publicité digitale progresse de 11 % quand le courrier recule." },
     { orateur: 1, q: "Le courrier est en déclin : pourquoi ne pas l’abandonner ?",
       r: "Pour trois raisons. Il finance aujourd’hui tout le reste. Son régime juridique est le plus souple : information et droit d’opposition suffisent, sans consentement préalable. Et le courrier adressé résiste beaucoup mieux que les imprimés sans adresse : indice 62 contre 26 en 2025, base 100 en 2019.",
