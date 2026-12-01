@@ -27,7 +27,7 @@ window.ORAL = {
       titre: "Le plan", orateur: 0, duree: 10,
       ecran: "Plan en cinq parties numérotées.",
       script: [
-        "Nous suivrons cinq temps : l’entreprise, son avantage concurrentiel, le SWOT, la démarche en cinq étapes du cours, puis notre analyse. Je présente les trois premiers, Alain la démarche, Linda nos recommandations."
+        "Nous suivrons cinq temps : l’entreprise, son avantage concurrentiel, le SWOT, l’analyse stratégique en cinq étapes, puis nos recommandations. Je présente les trois premiers, Alain la démarche, Linda nos recommandations."
       ],
       reperes: ["Ne pas lire les cinq titres un par un", "Annoncer qui parle ensuite"]
     },
@@ -53,9 +53,9 @@ window.ORAL = {
     },
     {
       titre: "L’avantage concurrentiel", orateur: 0, duree: 45,
-      ecran: "Tableau des quatre ressources face aux trois critères du cours ; bandeau −24,6 %.",
+      ecran: "Tableau des quatre ressources face aux trois critères d’un avantage durable ; bandeau −24,6 %.",
       script: [
-        "Le cours demande un avantage durable, défendable et tenable. Nous avons testé quatre ressources. Seul le référentiel mutualisé d’achats réels passe les trois critères : c’est la ressource clé. Le savoir-faire de modélisation est imitable, surtout avec l’IA. Les relations avec les enseignes sont un atout. L’adossement à WPP Media reste peu exploité.",
+        "Pour compter, l’avantage de Conexance doit être durable, défendable et tenable. Nous avons testé quatre ressources. Seul le référentiel mutualisé d’achats réels passe les trois critères : c’est la ressource clé. Le savoir-faire de modélisation est imitable, surtout avec l’IA. Les relations avec les enseignes sont un atout. L’adossement à WPP Media reste peu exploité.",
         "Ce que les concurrents n’ont pas : des transactions constatées, chez des centaines d’enseignes à la fois, et non des données déclarées.",
         "La limite : cet avantage a été construit pour un seul usage, le courrier, dont les volumes ont baissé de 24,6 % entre 2021 et 2025, et il dépend de la confiance des membres."
       ],
@@ -175,7 +175,7 @@ window.ORAL = {
       r: "Parce que plusieurs facteurs y changent à la fois : le droit applicable, le concurrent de référence, la coopérative Abacus d’Epsilon, et les enseignes qui alimentent i-Behaviour, qui sont britanniques. Les méthodes, la plateforme et l’équipe restent communes avec la France.",
       piege: "La part du Royaume-Uni dans les ventes n’est pas publiée : ne pas l’estimer de mémoire." },
     { orateur: 1, q: "Comment avez-vous attribué les notes des cinq forces ?",
-      r: "Selon la méthode du cours, de 0 pour une pression nulle à 9 pour une pression maximale. Chaque note est justifiée par un fait : la progression de la publicité digitale pour les substituts, la facilité de comparer les coûts au mille pour les clients, la taille de MV Group pour la rivalité. Le total de 35 sur 54 indique une pression moyenne à forte.",
+      r: "De 0 pour une pression nulle à 9 pour une pression maximale. Chaque note est justifiée par un fait : la progression de la publicité digitale pour les substituts, la facilité de comparer les coûts au mille pour les clients, la taille de MV Group pour la rivalité. Le total de 35 sur 54 indique une pression moyenne à forte.",
       piege: "Reconnaître que ce sont des estimations argumentées, à confronter à des entretiens." },
     { orateur: 1, q: "Le courrier est-il vraiment une vache à lait, alors que l’entreprise perd de l’argent ?",
       r: "La matrice classe un domaine selon la croissance de son marché et sa part relative, pas selon sa rentabilité réelle. Le courrier est bien en position forte sur un marché qui recule, mais les comptes 2025 montrent une perte de 499 000 euros. C’est pourquoi le retour à l’équilibre dès 2027 passe avant les investissements.",
@@ -200,7 +200,7 @@ window.ORAL = {
       piege: "Ne pas confondre avec le matchback : c’est la différence qui fait la preuve." },
     { orateur: 2, q: "Que contiendrait le contrat d’objectifs avec WPP Media ?",
       r: "Trois ans, une revue trimestrielle et des points de décision annuels. Quatre indicateurs en valeur : la marge par domaine, le chiffre d’affaires hors courrier en euros, le volume et la fraîcheur des données apportées par les membres, le taux de renouvellement des campagnes. Le groupe obtient des engagements lisibles ; l’équipe locale obtient un budget protégé.",
-      piege: "Relier au cours : c’est la réponse au problème d’agence." },
+      piege: "C’est la réponse au problème d’agence entre WPP et l’équipe locale." },
     { orateur: 2, q: "Pourquoi commencer par le commerce media, alors qu’il n’obtient que 13 sur 25 ?",
       r: "Justement parce que c’est un pilote, pas un investissement. Le retail media croît vite, mais près de 77 % de ses revenus viennent de la recherche sponsorisée sur les sites des distributeurs, un inventaire qu’une alliance d’enseignes moyennes ne possède pas. Un test limité avec cinq à dix adhérents et un critère d’arrêt écrit à l’avance dira si l’idée tient.",
       piege: "Ne pas le présenter comme une priorité : les priorités sont la pénétration et la digitalisation." },

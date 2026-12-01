@@ -38,7 +38,7 @@ window.ORAL = {
         "L’entreprise naît à Lille en 2006, quand l’américain Abacus arrête son activité française. Deux de ses dirigeants reprennent l’idée avec vingt enseignes.",
         "En 2016, WPP, l’un des premiers groupes publicitaires mondiaux, rachète l’entreprise. En 2022, la société prend le nom de Choreograph, la marque de données de WPP.",
         "Depuis, les changements s’accélèrent : le fondateur quitte la présidence en 2023, et un troisième président arrive fin 2025.",
-        "Le cours nous donne une clé de lecture, la théorie de l’agence : WPP, l’actionnaire unique, confie un métier de niche à une équipe locale qui le connaît mieux que lui. Ce point reviendra dans les problèmes de management."
+        "La théorie de l’agence éclaire cette situation : WPP, l’actionnaire unique, confie un métier de niche à une équipe locale qui le connaît mieux que lui. Ce point reviendra dans les problèmes de management."
       ],
       reperes: ["Ne pas lire les neuf dates : 2006, 2016, 2022, puis les présidents", "Principal = WPP, agent = l’équipe lilloise"]
     },
@@ -55,9 +55,9 @@ window.ORAL = {
     },
     {
       titre: "L’avantage n’est pas dans le canal, il est dans l’actif", orateur: 0, duree: 45,
-      ecran: "Tableau des quatre ressources face aux trois critères du cours, deux encadrés.",
+      ecran: "Tableau des quatre ressources face aux trois critères d’un avantage durable, deux encadrés.",
       script: [
-        "D’où vient l’avantage concurrentiel ? Le cours demande un avantage durable, défendable et financièrement tenable. Nous avons passé quatre ressources à ce filtre.",
+        "D’où vient l’avantage concurrentiel de Conexance ? Pour compter, il doit être durable, défendable et financièrement tenable. Nous avons passé quatre ressources à ce filtre.",
         "Une seule réussit les trois tests : le référentiel mutualisé d’achats réels. Les concurrents travaillent surtout sur des données déclarées. Conexance observe ce que des millions de foyers achètent réellement, chez des centaines d’enseignes à la fois. Pour l’imiter, il faudrait convaincre ces enseignes une par une.",
         "Mais cet avantage a été construit pour un seul usage, le courrier. Notre idée directrice est donc celle-ci : l’avantage n’est pas dans le canal, il est dans l’actif et dans la confiance des membres.",
         "Je passe la parole pour le diagnostic."
@@ -91,7 +91,7 @@ window.ORAL = {
       script: [
         "Deuxième étape : l’analyse concurrentielle. D’abord le cycle de vie. Les chiffres de l’ARCEP sont nets : entre 2021 et 2025, la publicité adressée a perdu 24,6 % de ses volumes et 20,9 % de ses revenus. Le cœur de métier est en phase de déclin.",
         "Une nuance utile : les prospectus sans adresse chutent bien plus vite. Le courrier qui repose sur des données résiste mieux.",
-        "Ensuite, les cinq forces de Porter, complétées par l’État, notées sur 9 comme dans le cours. La pression totale est de 35 sur 54. Elle vient surtout des substituts numériques, notés 8, et du pouvoir des clients, noté 7. La menace de nouveaux entrants est faible : personne ne veut entrer sur un marché en déclin."
+        "Ensuite, les cinq forces de Porter, complétées par l’État, notées de 0 à 9. La pression totale est de 35 sur 54. Elle vient surtout des substituts numériques, notés 8, et du pouvoir des clients, noté 7. La menace de nouveaux entrants est faible : personne ne veut entrer sur un marché en déclin."
       ],
       reperes: ["Les notes sont les nôtres, justifiées dans le rapport (tableau 7)", "En réserve : 41 sur 54 pour le marché des audiences digitales"]
     },
@@ -119,7 +119,7 @@ window.ORAL = {
       titre: "Étape 4 · L’équilibre d’abord, deux paris ensuite", orateur: 2, duree: 55,
       ecran: "Matrice de portefeuille des quatre domaines, quatre scénarios pour la place dans WPP.",
       script: [
-        "Quatrième étape : le portefeuille. Dans la matrice du cours, le courrier est une vache à lait qui s’essouffle : leader d’une niche qui se contracte. La connaissance client et les produits de données sont deux dilemmes. Le Royaume-Uni est un poids mort possible, à examiner chiffres en main. Le courrier devrait financer ces deux paris. Mais avec une perte en 2025, le retour à l’équilibre passe d’abord.",
+        "Quatrième étape : le portefeuille. Dans la matrice du BCG, le courrier est une vache à lait qui s’essouffle : leader d’une niche qui se contracte. La connaissance client et les produits de données sont deux dilemmes. Le Royaume-Uni est un poids mort possible, à examiner chiffres en main. Le courrier devrait financer ces deux paris. Mais avec une perte en 2025, le retour à l’équilibre passe d’abord.",
         "Reste la question de l’actionnaire. WPP veut économiser 500 millions de livres et a cédé plus de quinze actifs en un semestre. Nous avons comparé quatre scénarios.",
         "Nous recommandons le partenariat encadré : rester une coopérative neutre, branchée sur les outils de WPP Media pour des usages précis, autorisés par les membres. L’intégration complète ne viendra que si trois preuves sont réunies, car elle peut détruire la confiance des membres."
       ],
@@ -177,19 +177,19 @@ window.ORAL = {
       piege: "Ne pas dire « unique en France » : nous ne l’avons pas vérifié." },
     { orateur: 0, q: "En quoi la théorie de l’agence s’applique-t-elle ici ?",
       r: "WPP est le principal, l’équipe lilloise est l’agent. L’agent connaît mieux le métier que le principal : c’est une asymétrie d’information. Elle justifie des objectifs, des comptes rendus et des contrôles, qui ont un coût. Le contrat d’objectifs que nous proposons rend ces engagements lisibles des deux côtés.",
-      piege: "Chapitre 1 du cours : logique actionnariale et logique partenariale." },
+      piege: "Distinguer logique actionnariale et logique partenariale." },
     { orateur: 0, q: "L’un de vous travaille dans cette entreprise : votre analyse est-elle biaisée ?",
       r: "Nous avons choisi de ne travailler que sur des sources publiques, que chacun peut vérifier : registres légaux, communiqués de WPP, observatoires de l’ARCEP et du SRI, pages de la CNIL. Aucune donnée interne commerciale ou financière n’est utilisée, ce qui explique aussi nos limites sur la répartition par activité.",
       piege: "Rester factuel, sans se justifier longuement." },
 
     { orateur: 1, q: "Pourquoi quatre domaines d’activité, et non un par opération du catalogue ?",
-      r: "Un catalogue n’est pas une segmentation. Le cours définit le domaine d’activité stratégique par des facteurs clés de succès homogènes. La prospection et l’activation se gagnent sur les mêmes critères ; la connaissance client, elle, se gagne sur la qualité des modèles et la relation avec l’équipe du client.",
-      piege: "Citer la diapositive 31." },
+      r: "Un catalogue n’est pas une segmentation. Un domaine d’activité stratégique regroupe des activités qui se gagnent sur les mêmes facteurs clés de succès. La prospection et l’activation se gagnent sur les mêmes critères ; la connaissance client, elle, se gagne sur la qualité des modèles et la relation avec l’équipe du client.",
+      piege: "Donner l’exemple de la connaissance client." },
     { orateur: 1, q: "Pourquoi isoler le Royaume-Uni, qui est un critère géographique ?",
       r: "Parce que trois facteurs y diffèrent en même temps : le droit applicable, le concurrent de référence, qui est la coopérative Abacus d’Epsilon, et la base elle-même, distincte des programmes français. Les ressources communes sont la plateforme et les méthodes.",
       piege: "Nous ne connaissons pas la rentabilité de ce domaine." },
     { orateur: 1, q: "Vos notes sur les cinq forces ne sont-elles pas subjectives ?",
-      r: "Ce sont nos notes, et nous le disons. Chacune est justifiée par un fait daté dans le tableau 7 et en annexe B. La grille de 0 à 9 est celle du cours. Elle sert à comparer deux marchés et à hiérarchiser les pressions, pas à mesurer.",
+      r: "Ce sont nos notes, et nous le disons. Chacune est justifiée par un fait daté dans le tableau 7 et en annexe A. La grille de 0 à 9 sert à comparer deux marchés et à hiérarchiser les pressions, pas à mesurer.",
       piege: "Donner un exemple : substituts notés 8 parce que la publicité digitale progresse de 11 % quand le courrier recule." },
     { orateur: 1, q: "Le courrier est en déclin : pourquoi ne pas l’abandonner ?",
       r: "Pour trois raisons. Il finance aujourd’hui tout le reste. Son régime juridique est le plus souple : information et droit d’opposition suffisent, sans consentement préalable. Et le courrier adressé résiste beaucoup mieux que les imprimés sans adresse : indice 62 contre 26 en 2025, base 100 en 2019.",
@@ -215,10 +215,10 @@ window.ORAL = {
       piege: "Ne pas affirmer qu’une cession est prévue." },
     { orateur: 2, q: "Vos positions dans la matrice de portefeuille sont-elles mesurées ?",
       r: "Une seule donnée est mesurée : la croissance du marché de la publicité adressée, −3,9 % en 2025 selon l’ARCEP. Les parts de marché relatives et la taille des bulles sont nos estimations, parce que les ventes par domaine ne sont pas publiées. Le tableau 10 du rapport sépare ce qui est mesuré de ce qui est estimé.",
-      piege: "Dans la matrice du cours, le leader se lit à droite." },
-    { orateur: 2, q: "Pourquoi utiliser la matrice d’Ansoff, qui n’est pas dans le cours ?",
-      r: "La diapositive 54 demande quelles offres proposer, sur quels marchés et par quels moyens. Ansoff range simplement les réponses selon ces deux axes. Nous l’avons signalée comme un complément, et la décision repose sur notre grille de notation, pas sur la matrice.",
-      piege: "Ne pas la présenter comme un outil du cours." },
+      piege: "Dans la matrice du BCG, le leader se lit à droite." },
+    { orateur: 2, q: "Pourquoi utiliser la matrice d’Ansoff ?",
+      r: "Pour développer Conexance, il faut décider quelles offres proposer, sur quels marchés et par quels moyens. Ansoff range simplement les réponses selon ces deux axes. La décision repose sur notre grille de notation, pas sur la matrice.",
+      piege: "Ne pas confondre le classement et la décision." },
     { orateur: 2, q: "5 millions d’euros en 2029 : est-ce réaliste ?",
       r: "C’est le niveau de 2023, soit 18 % de plus qu’en 2025, un peu plus de 4 % par an. C’est un repère, pas une prévision, à recalibrer avec les données internes. Il vient après une condition plus urgente : revenir à l’équilibre d’exploitation dès 2027, puisque la perte d’exploitation atteint 500 000 euros en 2025.",
       piege: "L’ordre compte : l’équilibre d’abord, la croissance ensuite." },
