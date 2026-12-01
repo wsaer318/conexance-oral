@@ -2,8 +2,9 @@
 (function () {
   "use strict";
   const DATA = window.ORAL;
-  const CLE_NOMS = "conexance-membres";
-  const CLE_PRETES = "conexance-questions-pretes";
+  const CLE = DATA.cle || "conexance";
+  const CLE_NOMS = CLE + "-membres";
+  const CLE_PRETES = CLE + "-questions-pretes";
   const COULEURS = ["var(--o0)", "var(--o1)", "var(--o2)"];
   const $ = (id) => document.getElementById(id);
 
@@ -110,12 +111,12 @@
       card.style.setProperty("--c", COULEURS[c.orateur]);
       const left = el("div", "card-left");
       const a = el("a", "thumb");
-      a.href = "presentation/index.html#" + (i + 1);
+      a.href = DATA.lienCarte ? DATA.lienCarte.replace("{n}", i + 1) : "presentation/index.html#" + (i + 1);
       a.title = "Ouvrir le support à cette carte";
       a.target = "_blank";
       a.rel = "noopener";
       const img = document.createElement("img");
-      img.src = "assets/vignettes/c" + String(i + 1).padStart(2, "0") + ".png";
+      img.src = DATA.vignette ? DATA.vignette.replace("{nn}", String(i + 1).padStart(2, "0")) : "assets/vignettes/c" + String(i + 1).padStart(2, "0") + ".png";
       img.alt = "Aperçu de la carte " + (i + 1);
       img.loading = "lazy";
       a.appendChild(img);

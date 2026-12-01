@@ -168,3 +168,6 @@ code { background: var(--kraft); padding: 1px 6px; border-radius: 4px; font-size
 .chrono-pill b { font-family: var(--serif); font-weight: 400; font-size: 1.15rem; font-variant-numeric: tabular-nums; }
 .chrono-pill:hover { background: #2a3b78; }
 @media print { .chrono-pill { display: none !important; } }
+
+/* ----- lien entre les deux versions de l'oral ----- */
+.actions .switch { border-style: dashed; }

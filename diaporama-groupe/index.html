@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conexance · oral, version diaporama du groupe</title>
+<meta name="description" content="Script minuté, support et questions préparées pour l’oral d’analyse stratégique de Conexance by Choreograph.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="airmail" aria-hidden="true"></div>
+
+<header class="envelope">
+  <div class="envelope-main">
+    <div class="logos"><img src="../assets/logo_fges.png" alt="Faculté de gestion, économie et sciences, Université Catholique de Lille"><img src="../assets/logo_edn.png" alt="École du numérique"></div>
+    <p class="kicker">Innovation Management · oral de 10 minutes · diaporama du groupe</p>
+    <h1 id="titre"></h1>
+    <p class="sub" id="sous-titre"></p>
+    <nav class="actions">
+      <a class="btn primary" href="Analyse_strategique_Conexance.pdf" target="_blank" rel="noopener">Ouvrir le diaporama</a>
+      <a class="btn" href="../rapport.pdf" target="_blank" rel="noopener">Rapport complet</a>
+      <a class="btn switch" href="../index.html">← Version précédente</a>
+    </nav>
+  </div>
+  <aside class="envelope-side">
+    <div class="stamp" id="cachet"><span>durée visée</span><b id="duree-totale">10:00</b><span id="nb-cartes"></span></div>
+    <form class="senders" id="expediteurs" autocomplete="off">
+      <p class="label">Expéditeurs <small>(modifiable, gardé sur cet appareil)</small></p>
+    </form>
+  </aside>
+</header>
+
+<main>
+  <section class="block" id="tournee">
+    <div class="block-head">
+      <h2><span class="no">1</span> La tournée</h2>
+      <p>Quatorze diapositives, trois voix, dix minutes. Vaneck ouvre, Alain déroule la démarche, Linda conclut. Cliquer sur une diapositive mène à son texte.</p>
+    </div>
+    <div class="split" id="route-barre" aria-hidden="true"></div>
+    <div class="legs" id="route"></div>
+  </section>
+
+  <section class="block" id="script">
+    <div class="block-head">
+      <h2><span class="no">2</span> Le script, diapositive par diapositive</h2>
+      <p>Le texte est écrit pour être dit, pas lu. Les annotations au crayon rappellent quoi montrer et quoi ne pas affirmer.</p>
+    </div>
+    <div class="toolbar">
+      <div class="chips" id="filtre-script" role="group" aria-label="Filtrer par orateur"></div>
+      <label class="switch"><input type="checkbox" id="mode-reperes"> <span>Repères seuls</span></label>
+    </div>
+    <div class="cards" id="cartes"></div>
+  </section>
+
+  <section class="block" id="courrier">
+    <div class="block-head">
+      <h2><span class="no">3</span> Le courrier du jury</h2>
+      <p>Les questions probables, par personne. Ouvrir une enveloppe montre la réponse préparée et le piège à éviter.</p>
+    </div>
+    <div class="toolbar">
+      <div class="chips" id="filtre-questions" role="group" aria-label="Filtrer par orateur"></div>
+      <button class="btn small" id="tirage" type="button">Tirer une lettre au hasard</button>
+      <span class="progress" id="avancement"></span>
+    </div>
+    <div class="letters" id="lettres"></div>
+  </section>
+</main>
+
+<button class="chrono-pill" id="chrono-ouvrir" type="button" aria-expanded="false"><span>Répétition</span><b id="chrono-mini">00:00</b></button>
+
+<div class="chrono" id="chrono" hidden>
+  <div class="chrono-time"><b id="chrono-temps">00:00</b><span id="chrono-cible">cible 10:00</span></div>
+  <div class="chrono-now"><span class="label">Répétition</span><p id="chrono-carte">Lancer le chronomètre, puis passer les cartes avec la barre d’espace.</p></div>
+  <div class="chrono-delta" id="chrono-ecart"></div>
+  <div class="chrono-buttons">
+    <button class="btn small primary" id="chrono-go" type="button">Démarrer</button>
+    <button class="btn small" id="chrono-suivante" type="button" disabled>Carte suivante</button>
+    <button class="btn small" id="chrono-zero" type="button">Remettre à zéro</button>
+    <button class="btn small" id="chrono-fermer" type="button">Réduire</button>
+  </div>
+</div>
+
+<dialog id="modale">
+  <form method="dialog" class="letter-open">
+    <p class="who" id="modale-qui"></p>
+    <h3 id="modale-question"></h3>
+    <div id="modale-reponse" hidden>
+      <p id="modale-texte"></p>
+      <p class="pencil" id="modale-piege"></p>
+    </div>
+    <div class="modal-buttons">
+      <button class="btn small primary" type="button" id="modale-voir">Voir la réponse préparée</button>
+      <button class="btn small" type="button" id="modale-autre">Une autre</button>
+      <button class="btn small" value="fermer">Fermer</button>
+    </div>
+  </form>
+</dialog>
+
+<footer class="foot">
+  <p>Analyse fondée sur des sources publiques, arrêtées au 28 novembre 2026. Le contenu de cette page se modifie dans <code>diaporama-groupe/contenu.js</code>.</p>
+</footer>
+<div class="airmail bottom" aria-hidden="true"></div>
+
+<script src="contenu.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>
