@@ -18,7 +18,7 @@ window.ORAL = {
       titre: "Ouverture", orateur: 0, duree: 20,
       ecran: "Diapositive de titre : la question posée et les trois noms.",
       script: [
-        "Bonjour. Nous avons étudié Conexance by Choreograph, une entreprise lilloise du groupe WPP. Je précise que j’y travaille : notre analyse repose pourtant uniquement sur des sources publiques, que chacun peut vérifier.",
+        "Bonjour. Nous avons étudié Conexance by Choreograph, une entreprise lilloise du groupe WPP. Je précise que j’y travaille : notre analyse repose pourtant sur des sources publiques, que chacun peut vérifier.",
         "Notre question : comment transformer un avantage fondé sur les données d’achat et le courrier en une position durable ?"
       ],
       reperes: ["Dire d’emblée que l’analyse repose sur des sources publiques", "Regarder la salle, pas l’écran"]
@@ -36,10 +36,10 @@ window.ORAL = {
       ecran: "Frise en cinq dates (2006 à 2025) et trois chiffres : 32 salariés, 4,2 M€, deux territoires.",
       script: [
         "Conexance naît à Lille en 2006. WPP, l’un des premiers groupes publicitaires mondiaux, la rachète en 2016. En 2022, la société prend le nom de Choreograph, la marque de données de WPP ; la marque Conexance revient en 2024, et en 2025 l’entreprise rejoint WPP Media, le nouveau nom de GroupM.",
-        "Trois chiffres la résument : 32 salariés en moyenne en 2025, 4,2 millions d’euros de chiffre d’affaires, soit 37 % de moins qu’en 2021, et deux territoires, la France depuis Lille et le Royaume-Uni depuis Londres.",
+        "Trois chiffres la résument : 32 salariés en moyenne en 2025, 4,2 millions d’euros de chiffre d’affaires, soit 37 % de moins qu’en 2021, et deux territoires, la France et le Royaume-Uni, où elle anime la coopérative i-Behaviour.",
         "Retenez cette tension : une entreprise de vingt ans, reconnue dans son métier, dont les ventes ont reculé d’un tiers en quatre ans et qui a perdu 499 000 euros en 2025."
       ],
-      reperes: ["Insister sur −37 %, le chiffre qui pose le problème", "La perte de 2025 vient des comptes déposés en juillet 2026"]
+      reperes: ["Insister sur −37 %, le chiffre qui pose le problème", "La perte de 2025 vient des comptes déposés en juillet 2026", "Londres figure sur la diapositive mais pas dans le rapport, faute de source publique : à confirmer avant l’oral"]
     },
     {
       titre: "Le modèle : une coopérative de données", orateur: 0, duree: 45,
@@ -57,19 +57,19 @@ window.ORAL = {
       script: [
         "Pour compter, l’avantage de Conexance doit être durable, défendable et tenable. Nous avons testé quatre ressources. Seul le référentiel mutualisé d’achats réels passe les trois critères : c’est la ressource clé. Le savoir-faire de modélisation est imitable, surtout avec l’IA. Les relations avec les enseignes sont un atout. L’adossement à WPP Media reste peu exploité.",
         "Ce que les concurrents n’ont pas : des transactions constatées, chez des centaines d’enseignes à la fois, et non des données déclarées.",
-        "La limite : cet avantage a été construit pour un seul usage, le courrier, dont les volumes ont baissé de 24,6 % entre 2021 et 2025, et il dépend de la confiance des membres."
+        "Cet avantage a été construit avec le courrier, mais il ne s’y réduit pas : il tient aux données et à la confiance des membres qui les partagent. C’est aussi sa limite : le courrier a perdu 24,6 % de ses volumes entre 2021 et 2025, et tout repose sur cette confiance."
       ],
       reperes: ["Montrer la ligne « ressource clé » sur le tableau", "Le −24,6 % vient de l’ARCEP (volumes de publicité adressée)"]
     },
     {
-      titre: "Le SWOT", orateur: 0, duree: 45,
+      titre: "Le SWOT", orateur: 0, duree: 50,
       ecran: "Matrice SWOT en quatre cases et lecture croisée en bas.",
       script: [
         "En forces : un référentiel unique d’achats réels, plusieurs bases mutualisées, une offre complète et vingt ans d’expertise en modélisation. En faiblesses : des ventes en recul de 37 %, une perte en 2025, une dépendance au courrier et une marque changée deux fois.",
-        "Côté externe, l’opportunité majeure est la réforme du démarchage téléphonique : depuis août 2026, il exige le consentement préalable, et des budgets de conquête cherchent un autre canal. S’y ajoutent la croissance du retail media et le besoin de données fiables pour l’IA. Les menaces : le recul du courrier, un droit plus strict, de grands concurrents et les arbitrages de WPP.",
-        "La lecture croisée tient en trois verbes : saisir la réforme, prouver la performance, réduire la dépendance au courrier. Je laisse la parole à Alain pour la démarche en cinq étapes."
+        "Côté externe, l’opportunité majeure est la réforme du démarchage téléphonique : depuis août 2026, il exige le consentement préalable, et des budgets de conquête pourraient chercher un autre canal, ce qui reste à vérifier. S’y ajoutent la croissance du retail media et le besoin de données fiables pour l’IA. Les menaces : le recul du courrier, un droit plus strict, de grands concurrents et les arbitrages de WPP.",
+        "La lecture croisée donne trois priorités : saisir la réforme, prouver la performance, réduire la dépendance au courrier. Je laisse la parole à Alain pour la démarche en cinq étapes."
       ],
-      reperes: ["Finir sur les trois verbes, puis passer la parole", "La réforme du téléphone est une opportunité à tester, pas un report de budgets prouvé"]
+      reperes: ["Finir sur les trois priorités, puis passer la parole", "La réforme du téléphone est une opportunité à tester, pas un report de budgets prouvé"]
     },
     {
       titre: "Étape 1 · La segmentation", orateur: 1, duree: 40,
@@ -85,14 +85,14 @@ window.ORAL = {
       titre: "Étape 2 · L’analyse concurrentielle", orateur: 1, duree: 55,
       ecran: "À gauche, les quatre domaines sur le cycle de vie ; à droite, les six forces notées de 0 à 9, total 35 sur 54.",
       script: [
-        "Le cycle de vie montre un portefeuille déséquilibré : les produits de données en introduction, la connaissance client en croissance, le Royaume-Uni en maturité, et la prospection par courrier, le cœur du chiffre d’affaires, en déclin. Un déclin lent : −3,9 % en 2025, contre −9,9 % en 2024.",
+        "Le cycle de vie montre un portefeuille déséquilibré : les produits de données en introduction, la connaissance client en croissance, le Royaume-Uni en maturité, et la prospection par courrier, sans doute l’essentiel du chiffre d’affaires, en déclin. Un déclin lent : −3,9 % en 2025, contre −9,9 % en 2024.",
         "Sur le courrier, nous avons noté les cinq forces de Porter et les pouvoirs publics de 0 à 9. Les pressions les plus fortes viennent des substituts, l’e-mail, les réseaux sociaux et le retail media, à 8, et des clients, qui comparent facilement les coûts, à 7. Les nouveaux entrants pèsent peu, à 3 : réunir des centaines d’enseignes prend des années. Le total est de 35 sur 54.",
         "Conclusion : la trésorerie vient d’un marché en déclin lent, et la rentabilité du courrier dépend de la preuve de sa performance."
       ],
       reperes: ["Les notes sont des estimations argumentées, pas des mesures", "Lire seulement les deux barres rouges et la grise"]
     },
     {
-      titre: "Étape 3 · La stratégie générique", orateur: 1, duree: 40,
+      titre: "Étape 3 · La stratégie générique", orateur: 1, duree: 35,
       ecran: "Matrice des quatre stratégies génériques ; la niche par la différenciation est cochée.",
       script: [
         "Troisième étape : quelle stratégie générique ? La domination par les coûts est hors de portée : avec 4,2 millions d’euros de chiffre d’affaires, contre 83 millions pour MV Group, Conexance n’a pas les volumes, et l’affranchissement ne dépend pas d’elle.",
@@ -105,26 +105,26 @@ window.ORAL = {
       ecran: "Matrice BCG : le courrier en vache à lait, connaissance client et produits de données en dilemmes, le Royaume-Uni en poids mort.",
       script: [
         "Quatrième étape : arbitrer entre les domaines avec la matrice BCG. Les positions sont qualitatives, car ni les parts de marché ni les ventes par domaine ne sont publiées.",
-        "Trois orientations. Consolider le courrier, la vache à lait, qui doit financer le reste. Investir dans la connaissance client et les produits de données, deux dilemmes sur des marchés en croissance. Arbitrer le Royaume-Uni : mutualiser davantage avec la France, ou céder.",
+        "Sur le courrier, Conexance est leader de sa niche, les données d’achat mutualisées, même si elle reste petite face à l’ensemble des fichiers de prospection. Trois orientations. Consolider le courrier, la vache à lait, qui doit financer le reste. Investir dans la connaissance client et les produits de données, deux dilemmes sur des marchés en croissance. Arbitrer le Royaume-Uni : mutualiser davantage avec la France, ou céder.",
         "Vu du groupe WPP, nous recommandons un partenariat encadré avec WPP Media plutôt qu’une cession, avec un contrat d’objectifs. La neutralité vis-à-vis des enseignes membres est ce qui rend le partage de données possible."
       ],
       reperes: ["Dire que la vache à lait est en perte en 2025 : d’où l’équilibre d’abord", "Partenariat avant intégration : la confiance des membres est l’actif"]
     },
     {
-      titre: "Étape 5 · Les voies de développement", orateur: 1, duree: 55,
+      titre: "Étape 5 · Les voies de développement", orateur: 1, duree: 50,
       ecran: "Matrice d’Ansoff : quatre voies notées sur 25 (21, 20, 18, 13).",
       script: [
         "Dernière étape : les voies de développement, classées avec la matrice d’Ansoff et notées sur cinq critères : attrait du marché, cohérence avec l’avantage, faisabilité, risque et rapidité.",
-        "Deux priorités. La pénétration du marché, 21 sur 25 : recruter des adhérents dans les secteurs actuels grâce à la preuve de performance. Le développement de produits, 20 sur 25 : digitaliser l’offre, avec des ciblages activables en e-mail, sur les réseaux sociaux et en bannières grâce à WPP Media, et MyModel enrichi par l’IA.",
+        "Deux priorités. La pénétration du marché, 21 sur 25 : recruter des adhérents dans les secteurs actuels grâce à la preuve de performance. Le développement de produits, 20 sur 25 : digitaliser l’offre, avec des ciblages activables en e-mail, sur les réseaux sociaux et en bannières grâce à WPP Media, MyModel enrichi par l’IA et des jeux de données.",
         "Ensuite, le développement de marchés, 18 sur 25 : de nouvelles bases sectorielles, dans l’assurance, l’énergie ou la restauration, et d’autres pays européens. Enfin la diversification, 13 sur 25 : un commerce media mutualisé, que nous gardons au stade de pilote. Linda va maintenant présenter nos recommandations."
       ],
-      reperes: ["Un point d’écart entre 21 et 20 : les deux priorités avancent ensemble", "Pour l’e-mail, seulement avec un consentement qui couvre cet usage"]
+      reperes: ["Un point d’écart entre 21 et 20 : les deux priorités avancent ensemble", "Attrait de 5 pour le digital : c’est la taille du marché ; sa forte concurrence est comptée dans la faisabilité et le risque", "Pour l’e-mail, seulement avec un consentement qui couvre cet usage"]
     },
     {
-      titre: "Remédier aux points faibles", orateur: 2, duree: 50,
+      titre: "Remédier aux points faibles", orateur: 2, duree: 45,
       ecran: "Trois réponses numérotées : rentabiliser le courrier, rendre la différence visible, au moins 1,5 M€ hors courrier.",
       script: [
-        "Notre analyse répond d’abord aux points faibles, dans un ordre précis : rentabiliser et prouver d’abord, pour financer la diversification ensuite.",
+        "Nous répondons d’abord aux points faibles : rentabiliser et prouver, puis diversifier.",
         "Première réponse : rentabiliser le courrier. Une offre destinée aux annonceurs qui ne peuvent plus démarcher par téléphone, testée dès 2027 avec un groupe témoin pour prouver l’effet réel. Il faut aussi comprendre la hausse des charges externes, qui explique l’essentiel de la perte de 2025.",
         "Deuxième réponse : rendre la différence visible, avec une marque enfin stabilisée et un baromètre annuel de la performance du courrier ciblé.",
         "Troisième réponse : réaliser au moins 1,5 million d’euros hors courrier en 2029, avec des offres nouvelles, lancées après 2026. Un montant en euros, et non un pourcentage, parce qu’un pourcentage pourrait monter simplement parce que le courrier s’effondre."
@@ -132,21 +132,21 @@ window.ORAL = {
       reperes: ["Les repères sont à recalibrer avec les données internes", "Charges externes : +358 k€ en 2025, nature non détaillée dans l’annexe"]
     },
     {
-      titre: "Management et autres voies", orateur: 2, duree: 65,
+      titre: "Management et autres voies", orateur: 2, duree: 70,
       ecran: "Diagnostic en une ligne, quatre cercles (vision, organisation, performance, culture), puis la démarche d’exploration et ses pilotes.",
       script: [
-        "Côté management, notre diagnostic tient en quatre points : une marque changée deux fois, une gouvernance lointaine, une fatigue de la transformation dans le groupe et des équipes cloisonnées. Ce sont des hypothèses tirées de faits publics, à confronter aux équipes.",
+        "Côté management, nous relevons quatre difficultés : une marque changée deux fois, une gouvernance lointaine, une fatigue de la transformation dans le groupe et des équipes cloisonnées. Ce sont des hypothèses tirées de faits publics, à confronter aux équipes.",
         "Nous proposons une réponse par facette du management stratégique. Une vision, Conexance 2029. Une organisation avec un mandat clair pour le président. La performance pilotée par un contrat d’objectifs de trois ans avec WPP Media, qui répond au problème d’agence entre l’actionnaire et l’équipe locale. Et une culture appuyée sur des parcours de carrière et un comité des adhérents.",
-        "Pour explorer d’autres voies, une démarche en quatre temps : repérer, tester, décider, déployer, avec deux pilotes par an et des critères d’arrêt fixés à l’avance. Premier pilote : un commerce media mutualisé avec cinq à dix adhérents. Ensuite, les données pour l’IA et un MyModel conversationnel. Puis la Belgique, avec le réseau de WPP Media."
+        "Pour explorer d’autres voies, nous repérons les occasions, nous en testons deux par an au plus, avec des critères d’arrêt fixés à l’avance, et nous ne généralisons que ce qui réussit. Premier pilote : un commerce media mutualisé avec cinq à dix adhérents, parce que c’est le test le moins coûteux. Ensuite, les données pour l’IA et un MyModel conversationnel. Puis la Belgique. Les pilotes de données commencent par une analyse juridique : vendre des données à des tiers ferait de Conexance un responsable de traitement, et non plus un simple sous-traitant."
       ],
       reperes: ["Deux pilotes par an : une équipe de 32 personnes ne peut pas faire plus", "Dire « hypothèses » pour le diagnostic de management"]
     },
     {
-      titre: "Conclusion : cinq recommandations", orateur: 2, duree: 45,
+      titre: "Conclusion : cinq recommandations", orateur: 2, duree: 50,
       ecran: "Cinq recommandations, feuille de route 2027-2029, quatre repères, citation finale.",
       script: [
         "En conclusion, cinq recommandations : consolider le courrier ; réinvestir dans la connaissance client et les données ; s’appuyer sur WPP en restant neutre ; clarifier le management ; explorer par des pilotes.",
-        "Le calendrier tient en trois temps : stabiliser en 2027, innover et tester en 2028, généraliser en 2029. Nos repères : l’équilibre dès 2027, environ 5 millions d’euros de chiffre d’affaires en 2029, au moins 1,5 million hors courrier et un excédent brut d’exploitation d’au moins 10 %.",
+        "Le calendrier tient en trois temps : stabiliser en 2027, innover et tester en 2028, généraliser en 2029. Nos repères : l’équilibre dès 2027, environ 5 millions d’euros de chiffre d’affaires en 2029, au moins 1,5 million d’offres nouvelles hors courrier et un excédent brut d’exploitation d’au moins 10 %. Le financement suit le même ordre : la marge du courrier, puis une enveloppe négociée avec WPP, et sinon une reprise par un tiers.",
         "L’avenir de Conexance dépend moins du courrier que de sa capacité à rester l’endroit où des enseignes concurrentes acceptent de mettre leurs données en commun. Merci de votre attention, nous répondons à vos questions."
       ],
       reperes: ["Dire la dernière phrase lentement, sans regarder l’écran", "5 M€ en 2029 : le niveau de 2023, soit +18 % par rapport à 2025"]
@@ -178,11 +178,17 @@ window.ORAL = {
       r: "De 0 pour une pression nulle à 9 pour une pression maximale. Chaque note est justifiée par un fait : la progression de la publicité digitale pour les substituts, la facilité de comparer les coûts au mille pour les clients, la taille de MV Group pour la rivalité. Le total de 35 sur 54 indique une pression moyenne à forte.",
       piege: "Reconnaître que ce sont des estimations argumentées, à confronter à des entretiens." },
     { orateur: 1, q: "Le courrier est-il vraiment une vache à lait, alors que l’entreprise perd de l’argent ?",
-      r: "La matrice classe un domaine selon la croissance de son marché et sa part relative, pas selon sa rentabilité réelle. Le courrier est bien en position forte sur un marché qui recule, mais les comptes 2025 montrent une perte de 499 000 euros. C’est pourquoi le retour à l’équilibre dès 2027 passe avant les investissements.",
+      r: "La matrice classe un domaine selon la croissance de son marché et sa part relative, pas selon sa rentabilité réelle. Le courrier est bien en position forte sur sa niche, sur un marché qui recule, mais les comptes 2025 montrent une perte de 499 000 euros. C’est pourquoi le retour à l’équilibre dès 2027 passe avant les investissements.",
       piege: "Ne pas défendre la matrice au-delà de ce qu’elle mesure." },
     { orateur: 1, q: "Comment avez-vous obtenu 21, 20, 18 et 13 sur 25 ?",
       r: "Chaque voie est notée de 1 à 5 sur cinq critères : attrait du marché, cohérence avec l’avantage, faisabilité, maîtrise du risque et rapidité. Le détail figure dans la figure 11 du rapport. La pénétration a la note maximale en cohérence, faisabilité et rapidité, mais seulement 2 en attrait, parce que ses secteurs reculent. Le développement de produits a le profil inverse : 5 en attrait, une mise en œuvre moins directe. La diversification est la plus risquée et la plus lente : 2 en risque, 1 en rapidité.",
       piege: "Un point d’écart entre 21 et 20 ne départage pas vraiment : les deux priorités avancent ensemble." },
+    { orateur: 1, q: "Conexance est petite face à MV Group, mais leader dans votre matrice BCG : n’est-ce pas contradictoire ?",
+      r: "Non, parce que les deux comparaisons ne portent pas sur le même marché. Face à l’ensemble des fichiers de prospection, Conexance est petite : 4,2 millions d’euros, contre 83 pour MV Group. Mais sur la niche des données d’achat mutualisées entre enseignes, nous ne lui avons pas trouvé de rival en France : elle y est leader. C’est cette niche que nous plaçons dans la matrice, et sa croissance est approchée par celle du courrier adressé.",
+      piege: "Dire clairement quelle définition du marché on retient, et pourquoi." },
+    { orateur: 1, q: "Le marché digital subit la plus forte pression, 41 sur 54, et vous lui donnez pourtant 5 en attrait ?",
+      r: "L’attrait mesure la taille et la croissance du marché visé, et la publicité digitale progresse de 11 % par an. La pression concurrentielle n’est pas oubliée : elle est comptée dans la faisabilité et dans le risque, notés 4 et 3. C’est pour cela que nous passons par les outils de WPP Media au lieu d’entrer seuls.",
+      piege: "Ne pas confondre attrait du marché et facilité à y gagner." },
     { orateur: 1, q: "Digitaliser l’offre avec l’e-mail, n’est-ce pas contradictoire avec le droit de la prospection ?",
       r: "C’est la condition à respecter. L’e-mail de prospection exige un consentement, qui ne se transmet pas librement à des partenaires. Nous visons donc deux choses : activer les ciblages sur les plateformes publicitaires grâce aux outils de WPP Media, avec l’accord des adhérents, et n’utiliser l’e-mail que pour des adresses dont le consentement couvre cet usage.",
       piege: "Ne pas proposer de vendre des adresses e-mail de prospects : l’avantage juridique de Conexance est le courrier." },
@@ -202,8 +208,11 @@ window.ORAL = {
       r: "Trois ans, une revue trimestrielle et des points de décision annuels. Quatre indicateurs en valeur : la marge par domaine, le chiffre d’affaires hors courrier en euros, le volume et la fraîcheur des données apportées par les membres, le taux de renouvellement des campagnes. Le groupe obtient des engagements lisibles ; l’équipe locale obtient un budget protégé.",
       piege: "C’est la réponse au problème d’agence entre WPP et l’équipe locale." },
     { orateur: 2, q: "Pourquoi commencer par le commerce media, alors qu’il n’obtient que 13 sur 25 ?",
-      r: "Justement parce que c’est un pilote, pas un investissement. Le retail media croît vite, mais près de 77 % de ses revenus viennent de la recherche sponsorisée sur les sites des distributeurs, un inventaire qu’une alliance d’enseignes moyennes ne possède pas. Un test limité avec cinq à dix adhérents et un critère d’arrêt écrit à l’avance dira si l’idée tient.",
+      r: "Justement parce que c’est un pilote, pas un investissement, et le test le moins coûteux : quelques adhérents volontaires et un acheteur suffisent. Le retail media croît vite, mais près de 77 % de ses revenus viennent de la recherche sponsorisée sur les sites des distributeurs, un inventaire qu’une alliance d’enseignes moyennes ne possède pas. Un test limité avec cinq à dix adhérents et un critère d’arrêt écrit à l’avance dira si l’idée tient.",
       piege: "Ne pas le présenter comme une priorité : les priorités sont la pénétration et la digitalisation." },
+    { orateur: 2, q: "Vendre des jeux de données ou faire du commerce media, est-ce compatible avec le statut de sous-traitant ?",
+      r: "Pas en l’état. Aujourd’hui, Conexance traite les données sur instruction de chaque membre. Vendre des audiences ou des jeux de données à des tiers en ferait un responsable de traitement, ou un coresponsable avec les membres : il faudrait une base légale propre, une information des consommateurs et une analyse d’impact. C’est pourquoi ces pilotes commencent par une analyse juridique.",
+      piege: "Ne pas répondre que « l’accord des membres » suffit." },
     { orateur: 2, q: "Pourquoi la Belgique ?",
       r: "Pour la proximité de langue et l’accès au réseau de WPP Media. Mais rien ne la désigne plus qu’un autre pays tant qu’aucun partenaire local ni premier client n’est identifié : c’est pourquoi elle vient en dernier dans l’ordre des pilotes.",
       piege: "Ne pas affirmer qu’un marché belge comparable existe : c’est à vérifier." },
